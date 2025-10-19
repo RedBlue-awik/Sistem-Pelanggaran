@@ -1,0 +1,17 @@
+{
+    "name": "dell/sisplang",
+    "autoload": {
+        "psr-4": {
+            "Dell\\Sisplang\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "RedBlue-awik",
+            "email": "bagasawik7@gmail.com"
+        }
+    ],
+    "require": {
+        "phpoffice/phpspreadsheet": "^4.5"
+    }
+}

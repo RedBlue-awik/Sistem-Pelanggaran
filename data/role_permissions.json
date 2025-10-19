@@ -1,0 +1,29 @@
+{
+    "admin": {
+        "dashboard": 1,
+        "data_siswa": 1,
+        "jenis_pelanggaran": 1,
+        "input_pelanggaran": 1,
+        "laporan": 0,
+        "pengaturan": 1,
+        "manajemen_user": 1
+    },
+    "guru": {
+        "dashboard": 1,
+        "data_siswa": 1,
+        "jenis_pelanggaran": 1,
+        "input_pelanggaran": 1,
+        "laporan": 1,
+        "pengaturan": 0,
+        "manajemen_user": 0
+    },
+    "siswa": {
+        "dashboard": 1,
+        "lihat_profil": 1,
+        "riwayat_pelanggaran": 1,
+        "edit_profil": 1,
+        "input_pelanggaran": 0,
+        "laporan": 0,
+        "pengaturan": 0
+    }
+}
